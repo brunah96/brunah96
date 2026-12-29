@@ -1,6 +1,6 @@
 # Bruna Henriques
 
-Third-year Informatics and Computing Engineering student at FEUP, in Porto. I'm also IT Coordinator at BEST Porto, where I lead a team that develops apps and websites for the association.
+Third-year Informatics and Computing Engineering student at FEUP, in Porto. 
 
 ### Projects
 
